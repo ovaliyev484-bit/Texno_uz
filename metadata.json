@@ -1,0 +1,6 @@
+{
+  "name": "Malika AI",
+  "description": "Multi-agent ovozli buyruqlar va aqlli boshqaruv tizimi. O'zbek tilida to'liq ishlaydi, rasm va videolar yaratish, montaj qilish hamda kompyuter/telefonlarni boshqarish imkoniyatiga ega.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

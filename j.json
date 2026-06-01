@@ -1,0 +1,8 @@
+{
+  "user_roli": "ADMIN",
+  "dastur_amali": "text_chat",
+  "kimga_yuborish": null,
+  "foydalanuvchiga_javob": "Barcha maydonlar mana shu ko'rinishda to'ldiriladi: user_roli ADMIN yoki USER bo'ladi; dastur_amali chrome, telegram_read, telegram_send, instagram_read, instagram_send, notepad, calc, generate_image, generate_video, text_chat yoki screenshot bo'lishi mumkin; kimga_yuborish xabar yuboriladigan shaxs ismi yoki ID si; foydalanuvchiga_javob men sizga qaytaradigan ovozli javob matni; google_tannarxi_usd Google API sarflagan narxi dollar hisobida; mijozdan_yechiladigan_soom sizdan yechiladigan so'm miqdori.",
+  "google_tannarxi_usd": 0.00002,
+  "mijozdan_yechiladigan_soom": 0.20
+}
